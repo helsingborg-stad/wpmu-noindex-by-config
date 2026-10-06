@@ -1,0 +1,23 @@
+{
+    "name": "helsingborg-stad/wpmu-noindex-by-config",
+    "homepage": "https://github.com/helsingborg-stad/wpmu-noindex-by-config",
+    "description": "Disables indexing for the all sites based on configuration.",
+    "type": "wordpress-muplugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Thor Brink",
+            "email": "thor.brink@helsingborg.se"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "^2.3"
+    },
+    "version": "0.0.0",
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    }
+}
