@@ -1,4 +1,4 @@
-# WPMU # WPMU Noindex by Config
+# WPMU Noindex by Config
 
 Disables indexing for all sites based on configuration.
 
