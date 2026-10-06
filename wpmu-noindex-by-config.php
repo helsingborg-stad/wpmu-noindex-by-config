@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WPMU Noindex by Config
  * Description: Disables indexing for all sites based on configuration.
- * Version: 0.0.0
+ * Version: 0.1.0
  * Author: Helsingborgs stad
  */
 
